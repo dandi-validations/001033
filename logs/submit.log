@@ -1,0 +1,492 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T02:19:15+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T02:19:15+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001033 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001033 --output ./derivatives bash './code/run.sh' '.' '001033' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001033/draft/dandiset.yaml?versionId=8kdSHYmfOXflI2afaaOKaLwyKuxeTh7_'"...
+2026-12-13T02:19:15+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001033 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-4-7V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-3V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-4-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-10-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-10-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-10V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-11V_obj-16fmkvo_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-11V_obj-1vc34o7_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-12V_obj-1blzmcy_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-12V_obj-el3nnw_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-14-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-15-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-16V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-17V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-14-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-13-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-12V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-13-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-13V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-14-4V_obj-1up4754_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-14-4V_obj-16mtu4y_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-14V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-17V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-3-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-20Hz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-20Hz-sine-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-7V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-7V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-10V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-5-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-8V_obj-1nez2g7_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-8V_obj-m2f6dw_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-5-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-6-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-7V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-5-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-6-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-8V_obj-1gjgapm_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-8V_obj-u3eo3d_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-9V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-5-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-100Hz-sine-stimulation-5-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-4-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-500Hz-sine-stimulation-5-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-5-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-2V_obj-1p6fp09_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-2V_obj-bskrr_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-160Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-1280Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4-6V_obj-1bgk9v2_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-320Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4-6V_obj-1t5yauw_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-40kHz-sine-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-40kHz-sine-stimulation-4-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-640Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20Hz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-5-2/sub-5-2_ses-40kHz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-11V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-12-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-10V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20Hz-sine-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-12V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-15V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-13V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-14V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-16V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-17V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-18V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-19V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-20V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-9V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-7V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-spindle-stimulation-18V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-spindle-stimulation-19V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-20kHz-spindle-stimulation-20V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-7V_obj-1leh3p7_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-6-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-7V_obj-fpnl5l_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-9V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-9V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-4-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-5-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-14V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-12V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-16V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-10V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-6V_obj-1vlvowf_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-4-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-8V_obj-dvh3n0_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-8V_obj-cqxn3y_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-3-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-5-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-6V_obj-duxj5c_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-3-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-4-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-3-4V_obj-164xwqf_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-10V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-3-4V_obj-1w921oy_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-4-4V_obj-1f4kphk_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-4-4V_obj-4kvqcc_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-5V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20Hz-sine-stimulation-4-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-9V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-7V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-10V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20Hz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-11V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-3-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-12V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-9V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-spindle-stimulation-11V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-8V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-6V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-20kHz-spindle-stimulation-12V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2-2V_obj-18m9zww_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2-2V_obj-w7cn1g_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-3-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-3V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-2V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-6V_obj-1nm8ocl_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-6V_obj-e4pbul_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-3-4V_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001033/sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-3V_image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 193)
+Registered 193 of 193 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001033 (--missing-file-content=stream, -J 8) ===
+2026-12-13 02:19:22,539 [    INFO] Validating 193 files
+2026-12-13 02:19:30,659 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:30,707 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:31,145 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:31,262 [    INFO] [1/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5-6V_image.nwb: OK
+2026-12-13 02:19:31,304 [    INFO] [2/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-13 02:19:31,589 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:31,798 [    INFO] [3/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-4-7V_image.nwb: OK
+2026-12-13 02:19:31,816 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:31,820 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:31,835 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:31,977 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:19:32,111 [    INFO] [4/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5-2V_image.nwb: OK
+2026-12-13 02:19:32,333 [    INFO] [5/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-3V_image.nwb: OK
+2026-12-13 02:19:32,424 [    INFO] [6/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:32,464 [    INFO] [7/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:19:32,529 [    INFO] [8/193] sub-1-2/sub-1-2_ses-20Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:19:33,216 [    INFO] [9/193] sub-4-2/sub-4-2_ses-100Hz-sine-stimulation-5-6V_image.nwb: OK
+2026-12-13 02:19:33,438 [    INFO] [10/193] sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-5-2V_image.nwb: OK
+2026-12-13 02:19:33,825 [    INFO] [11/193] sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-2V_obj-bskrr_image.nwb: OK
+2026-12-13 02:19:34,267 [    INFO] [12/193] sub-4-2/sub-4-2_ses-500Hz-sine-stimulation-5-6V_image.nwb: OK
+2026-12-13 02:19:34,292 [    INFO] [13/193] sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:19:34,679 [    INFO] [14/193] sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-2V_obj-1p6fp09_image.nwb: OK
+2026-12-13 02:19:34,728 [    INFO] [15/193] sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:19:34,811 [    INFO] [16/193] sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-13 02:19:35,035 [    INFO] [17/193] sub-4-2/sub-4-2_ses-50Hz-sine-stimulation-5-6V_image.nwb: OK
+2026-12-13 02:19:35,563 [    INFO] [18/193] sub-4-2/sub-4-2_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:35,857 [    INFO] [19/193] sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-6V_obj-duxj5c_image.nwb: OK
+2026-12-13 02:19:36,299 [    INFO] [20/193] sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:36,414 [    INFO] [21/193] sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-12V_image.nwb: OK
+2026-12-13 02:19:36,592 [    INFO] [22/193] sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-5-2V_image.nwb: OK
+2026-12-13 02:19:36,612 [    INFO] [23/193] sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-13 02:19:36,965 [    INFO] [24/193] sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-16V_image.nwb: OK
+2026-12-13 02:19:37,023 [    INFO] [25/193] sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-14V_image.nwb: OK
+2026-12-13 02:19:37,532 [    INFO] [26/193] sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:19:37,765 [    INFO] [27/193] sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:19:37,876 [    INFO] [28/193] sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-13 02:19:38,328 [    INFO] [29/193] sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:19:38,429 [    INFO] [30/193] sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-6V_obj-1vlvowf_image.nwb: OK
+2026-12-13 02:19:38,616 [    INFO] [31/193] sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:19:38,714 [    INFO] [32/193] sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-6V_image.nwb: OK
+2026-12-13 02:19:39,018 [    INFO] [33/193] sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-8V_obj-dvh3n0_image.nwb: OK
+2026-12-13 02:19:39,328 [    INFO] [34/193] sub-7-2/sub-7-2_ses-2kHz-sine-stimulation-4-8V_obj-cqxn3y_image.nwb: OK
+2026-12-13 02:19:39,683 [    INFO] [35/193] sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:19:39,733 [    INFO] [36/193] sub-7-2/sub-7-2_ses-20kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-13 02:19:40,369 [    INFO] [37/193] sub-7-2/sub-7-2_ses-20Hz-sine-stimulation-4-5V_image.nwb: OK
+2026-12-13 02:19:40,546 [    INFO] [38/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-13 02:19:40,569 [    INFO] [39/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-13 02:19:40,584 [    INFO] [40/193] sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2-4V_image.nwb: OK
+2026-12-13 02:19:40,875 [    INFO] [41/193] sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2V_image.nwb: OK
+2026-12-13 02:19:41,121 [    INFO] [42/193] sub-9-2/sub-9-2_ses-20kHz-spindle-stimulation-11V_image.nwb: OK
+2026-12-13 02:19:41,684 [    INFO] [43/193] sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-3V_image.nwb: OK
+2026-12-13 02:19:41,947 [    INFO] [44/193] sub-9-2/sub-9-2_ses-20Hz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:19:42,248 [    INFO] [45/193] sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:19:42,496 [    INFO] [46/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-13 02:19:42,560 [    INFO] [47/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-12V_image.nwb: OK
+2026-12-13 02:19:42,620 [    INFO] [48/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-13 02:19:42,753 [    INFO] [49/193] sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-6V_obj-e4pbul_image.nwb: OK
+2026-12-13 02:19:42,888 [    INFO] [50/193] sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-4V_image.nwb: OK
+2026-12-13 02:19:43,603 [    INFO] [51/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-3-4V_image.nwb: OK
+2026-12-13 02:19:43,713 [    INFO] [52/193] sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2-2V_obj-18m9zww_image.nwb: OK
+2026-12-13 02:19:44,076 [    INFO] [53/193] sub-9-2/sub-9-2_ses-20Hz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:19:44,395 [    INFO] [54/193] sub-9-2/sub-9-2_ses-20kHz-spindle-stimulation-12V_image.nwb: OK
+2026-12-13 02:19:44,536 [    INFO] [55/193] sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-2-2V_obj-w7cn1g_image.nwb: OK
+2026-12-13 02:19:44,644 [    INFO] [56/193] sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-2V_image.nwb: OK
+2026-12-13 02:19:44,660 [    INFO] [57/193] sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-3V_image.nwb: OK
+2026-12-13 02:19:44,707 [    INFO] [58/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-11V_image.nwb: OK
+2026-12-13 02:19:45,569 [    INFO] [59/193] sub-9-2/sub-9-2_ses-2kHz-sine-stimulation-3-4V_image.nwb: OK
+2026-12-13 02:19:45,632 [    INFO] [60/193] sub-9-2/sub-9-2_ses-20kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:19:46,041 [    INFO] [61/193] sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-2-6V_obj-1nm8ocl_image.nwb: OK
+2026-12-13 02:19:46,172 [    INFO] [62/193] sub-9-2/sub-9-2_ses-2kHz-spindle-stimulation-3-4V_image.nwb: OK
+2026-12-13 02:19:46,397 [    INFO] [63/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-6V_image.nwb: OK
+2026-12-13 02:19:46,437 [    INFO] [64/193] sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:46,604 [    INFO] [65/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-13 02:19:46,678 [    INFO] [66/193] sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:19:47,480 [    INFO] [67/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:19:47,548 [    INFO] [68/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:47,998 [    INFO] [69/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5-6V_image.nwb: OK
+2026-12-13 02:19:47,999 [    INFO] [70/193] sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:19:48,254 [    INFO] [71/193] sub-2-2/sub-2-2_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:48,347 [    INFO] [72/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-7V_image.nwb: OK
+2026-12-13 02:19:48,434 [    INFO] [73/193] sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:19:48,559 [    INFO] [74/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:19:49,377 [    INFO] [75/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:19:49,458 [    INFO] [76/193] sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-13 02:19:49,888 [    INFO] [77/193] sub-2-2/sub-2-2_ses-20Hz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:19:49,909 [    INFO] [78/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-5-2V_image.nwb: OK
+2026-12-13 02:19:50,049 [    INFO] [79/193] sub-2-2/sub-2-2_ses-2kHz-spindle-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:19:50,064 [    INFO] [80/193] sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:19:50,432 [    INFO] [81/193] sub-2-2/sub-2-2_ses-2kHz-sine-stimulation-4-6V_image.nwb: OK
+2026-12-13 02:19:50,669 [    INFO] [82/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:19:51,460 [    INFO] [83/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-3-4V_obj-1w921oy_image.nwb: OK
+2026-12-13 02:19:51,512 [    INFO] [84/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-13 02:19:51,786 [    INFO] [85/193] sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-3-8V_image.nwb: OK
+2026-12-13 02:19:51,920 [    INFO] [86/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-4-4V_obj-1f4kphk_image.nwb: OK
+2026-12-13 02:19:52,021 [    INFO] [87/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-4-4V_obj-4kvqcc_image.nwb: OK
+2026-12-13 02:19:52,114 [    INFO] [88/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-13 02:19:52,311 [    INFO] [89/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-13 02:19:52,668 [    INFO] [90/193] sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:19:53,190 [    INFO] [91/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:53,216 [    INFO] [92/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-13 02:19:53,603 [    INFO] [93/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-13 02:19:54,020 [    INFO] [94/193] sub-8-2/sub-8-2_ses-2kHz-sine-stimulation-3-4V_obj-164xwqf_image.nwb: OK
+2026-12-13 02:19:54,290 [    INFO] [95/193] sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-5-2V_image.nwb: OK
+2026-12-13 02:19:54,363 [    INFO] [96/193] sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:19:54,386 [    INFO] [97/193] sub-8-2/sub-8-2_ses-20Hz-sine-stimulation-3-4V_image.nwb: OK
+2026-12-13 02:19:54,718 [    INFO] [98/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-6V_image.nwb: OK
+2026-12-13 02:19:55,412 [    INFO] [99/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-8V_obj-1nez2g7_image.nwb: OK
+2026-12-13 02:19:55,577 [    INFO] [100/193] sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-6V_image.nwb: OK
+2026-12-13 02:19:55,804 [    INFO] [101/193] sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:19:56,206 [    INFO] [102/193] sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:19:56,392 [    INFO] [103/193] sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:19:56,527 [    INFO] [104/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-13 02:19:56,640 [    INFO] [105/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:19:56,659 [    INFO] [106/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-13 02:19:57,334 [    INFO] [107/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:19:57,626 [    INFO] [108/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-8V_obj-1gjgapm_image.nwb: OK
+2026-12-13 02:19:57,747 [    INFO] [109/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-4-8V_obj-m2f6dw_image.nwb: OK
+2026-12-13 02:19:57,976 [    INFO] [110/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-8V_obj-u3eo3d_image.nwb: OK
+2026-12-13 02:19:58,253 [    INFO] [111/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-6-6V_image.nwb: OK
+2026-12-13 02:19:58,405 [    INFO] [112/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-5-8V_image.nwb: OK
+2026-12-13 02:19:58,669 [    INFO] [113/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-5-2V_image.nwb: OK
+2026-12-13 02:19:58,759 [    INFO] [114/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-6-2V_image.nwb: OK
+2026-12-13 02:19:59,307 [    INFO] [115/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-13 02:19:59,612 [    INFO] [116/193] sub-3-2/sub-3-2_ses-2kHz-spindle-stimulation-5V_image.nwb: OK
+2026-12-13 02:19:59,696 [    INFO] [117/193] sub-3-2/sub-3-2_ses-2kHz-sine-stimulation-5-6V_image.nwb: OK
+2026-12-13 02:19:59,829 [    INFO] [118/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-13-4V_image.nwb: OK
+2026-12-13 02:20:00,112 [    INFO] [119/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-12V_obj-el3nnw_image.nwb: OK
+2026-12-13 02:20:00,124 [    INFO] [120/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-13V_image.nwb: OK
+2026-12-13 02:20:00,548 [    INFO] [121/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-17V_image.nwb: OK
+2026-12-13 02:20:00,671 [    INFO] [122/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-11V_obj-16fmkvo_image.nwb: OK
+2026-12-13 02:20:01,199 [    INFO] [123/193] sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:20:01,462 [    INFO] [124/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-12V_image.nwb: OK
+2026-12-13 02:20:01,563 [    INFO] [125/193] sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:20:01,715 [    INFO] [126/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-15-2V_image.nwb: OK
+2026-12-13 02:20:02,121 [    INFO] [127/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-13 02:20:02,142 [    INFO] [128/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-14-4V_obj-1up4754_image.nwb: OK
+2026-12-13 02:20:02,567 [    INFO] [129/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-14-4V_image.nwb: OK
+2026-12-13 02:20:02,573 [    INFO] [130/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-12V_obj-1blzmcy_image.nwb: OK
+2026-12-13 02:20:03,096 [    INFO] [131/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-17V_image.nwb: OK
+2026-12-13 02:20:03,401 [    INFO] [132/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-10-8V_image.nwb: OK
+2026-12-13 02:20:03,589 [    INFO] [133/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-13 02:20:03,729 [    INFO] [134/193] sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:20:03,932 [    INFO] [135/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-13 02:20:04,081 [    INFO] [136/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-10-6V_image.nwb: OK
+2026-12-13 02:20:04,441 [    INFO] [137/193] sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:20:04,520 [    INFO] [138/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-14-8V_image.nwb: OK
+2026-12-13 02:20:04,824 [    INFO] [139/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-14V_image.nwb: OK
+2026-12-13 02:20:05,330 [    INFO] [140/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-16V_image.nwb: OK
+2026-12-13 02:20:05,462 [    INFO] [141/193] sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:20:05,572 [    INFO] [142/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-11V_obj-1vc34o7_image.nwb: OK
+2026-12-13 02:20:05,788 [    INFO] [143/193] sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-13 02:20:05,911 [    INFO] [144/193] sub-10-2/sub-10-2_ses-20kHz-sine-stimulation-4-8V_image.nwb: OK
+2026-12-13 02:20:06,281 [    INFO] [145/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-13-8V_image.nwb: OK
+2026-12-13 02:20:06,324 [    INFO] [146/193] sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-3-8V_image.nwb: OK
+2026-12-13 02:20:06,592 [    INFO] [147/193] sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4-6V_image.nwb: OK
+2026-12-13 02:20:07,272 [    INFO] [148/193] sub-10-2/sub-10-2_ses-2kHz-spindle-stimulation-4V_image.nwb: OK
+2026-12-13 02:20:07,389 [    INFO] [149/193] sub-10-2/sub-10-2_ses-2kHz-sine-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:20:07,460 [    INFO] [150/193] sub-10-2/sub-10-2_ses-20kHz-spindle-stimulation-14-4V_obj-16mtu4y_image.nwb: OK
+2026-12-13 02:20:07,628 [    INFO] [151/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-13V_image.nwb: OK
+2026-12-13 02:20:07,935 [    INFO] [152/193] sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-7V_obj-fpnl5l_image.nwb: OK
+2026-12-13 02:20:08,277 [    INFO] [153/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-19V_image.nwb: OK
+2026-12-13 02:20:08,419 [    INFO] [154/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-20V_image.nwb: OK
+2026-12-13 02:20:08,625 [    INFO] [155/193] sub-6-2/sub-6-2_ses-20kHz-spindle-stimulation-20V_image.nwb: OK
+2026-12-13 02:20:09,062 [    INFO] [156/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:20:09,292 [    INFO] [157/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-17V_image.nwb: OK
+2026-12-13 02:20:09,395 [    INFO] [158/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-12-5V_image.nwb: OK
+2026-12-13 02:20:09,621 [    INFO] [159/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-16V_image.nwb: OK
+2026-12-13 02:20:09,723 [    INFO] [160/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-12V_image.nwb: OK
+2026-12-13 02:20:10,188 [    INFO] [161/193] sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:20:10,273 [    INFO] [162/193] sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-6V_image.nwb: OK
+2026-12-13 02:20:10,530 [    INFO] [163/193] sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-8V_image.nwb: OK
+2026-12-13 02:20:11,045 [    INFO] [164/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-13 02:20:11,173 [    INFO] [165/193] sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-7V_obj-1leh3p7_image.nwb: OK
+2026-12-13 02:20:11,251 [    INFO] [166/193] sub-6-2/sub-6-2_ses-20kHz-spindle-stimulation-19V_image.nwb: OK
+2026-12-13 02:20:11,658 [    INFO] [167/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-15V_image.nwb: OK
+2026-12-13 02:20:11,835 [    INFO] [168/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-18V_image.nwb: OK
+2026-12-13 02:20:12,058 [    INFO] [169/193] sub-6-2/sub-6-2_ses-20Hz-sine-stimulation-5V_image.nwb: OK
+2026-12-13 02:20:12,121 [    INFO] [170/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-13 02:20:12,494 [    INFO] [171/193] sub-6-2/sub-6-2_ses-2kHz-spindle-stimulation-9V_image.nwb: OK
+2026-12-13 02:20:12,868 [    INFO] [172/193] sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-6V_image.nwb: OK
+2026-12-13 02:20:13,089 [    INFO] [173/193] sub-6-2/sub-6-2_ses-20kHz-spindle-stimulation-18V_image.nwb: OK
+2026-12-13 02:20:13,222 [    INFO] [174/193] sub-6-2/sub-6-2_ses-20Hz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:20:13,434 [    INFO] [175/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-7V_image.nwb: OK
+2026-12-13 02:20:13,902 [    INFO] [176/193] sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-6-5V_image.nwb: OK
+2026-12-13 02:20:13,921 [    INFO] [177/193] sub-6-2/sub-6-2_ses-2kHz-sine-stimulation-9V_image.nwb: OK
+2026-12-13 02:20:14,084 [    INFO] [178/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-14V_image.nwb: OK
+2026-12-13 02:20:14,390 [    INFO] [179/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-10V_image.nwb: OK
+2026-12-13 02:20:14,813 [    INFO] [180/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-8V_image.nwb: OK
+2026-12-13 02:20:15,144 [    INFO] [181/193] sub-6-2/sub-6-2_ses-20kHz-sine-stimulation-11V_image.nwb: OK
+2026-12-13 02:20:15,153 [    INFO] [182/193] sub-6-2/sub-6-2_ses-20Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:20:15,200 [    INFO] [183/193] sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:20:15,816 [    INFO] [184/193] sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4V_image.nwb: OK
+2026-12-13 02:20:16,008 [    INFO] [185/193] sub-5-2/sub-5-2_ses-40kHz-sine-stimulation-4-4V_image.nwb: OK
+2026-12-13 02:20:16,159 [    INFO] [186/193] sub-5-2/sub-5-2_ses-160Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:20:16,191 [    INFO] [187/193] sub-5-2/sub-5-2_ses-320Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:20:16,626 [    INFO] [188/193] sub-5-2/sub-5-2_ses-1280Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:20:16,975 [    INFO] [189/193] sub-5-2/sub-5-2_ses-40kHz-sine-stimulation-4-2V_image.nwb: OK
+2026-12-13 02:20:17,008 [    INFO] [190/193] sub-5-2/sub-5-2_ses-640Hz-sine-stimulation-5-4V_image.nwb: OK
+2026-12-13 02:20:17,247 [    INFO] [191/193] sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4-6V_obj-1t5yauw_image.nwb: OK
+2026-12-13 02:20:17,453 [    INFO] [192/193] sub-5-2/sub-5-2_ses-40kHz-sine-stimulation-4-6V_image.nwb: OK
+2026-12-13 02:20:17,728 [    INFO] [193/193] sub-5-2/sub-5-2_ses-20Hz-sine-stimulation-4-6V_obj-1bgk9v2_image.nwb: OK
+2026-12-13 02:20:18,808 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 193
+By severity:
+  INFO: 193
+By validator:
+  dandi: 193
+By standard:
+  DANDI-LAYOUT: 193
+2026-12-13 02:20:18,808 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.19.20Z-3910.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 02:20:19,367 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.20.19Z-46513.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001033/001033/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001033/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T02:20:27+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001033 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001033 --output ./derivatives bash './code/run.sh' '.' '001033' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001033/draft/dandiset.yaml?versionId=8kdSHYmfOXflI2afaaOKaLwyKuxeTh7_'
+Log files location: ./logs/duct_
+Wall Clock Time: 71.532 sec
+Memory Peak Usage (RSS): 2.1 GB
+Memory Average Usage (RSS): 1.5 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 379.7 GB
+Memory Peak Percentage: 11.40%
+Memory Average Percentage: 8.49%
+CPU Peak Usage: 468.90%
+Average CPU Usage: 196.29%
+
